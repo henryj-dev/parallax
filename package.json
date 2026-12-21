@@ -29,10 +29,10 @@
   },
   "packageManager": "pnpm@11.9.0",
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/nodemailer": "8.0.2",
-    "oxlint": "^1.88.0",
-    "typescript": "^7.0.2"
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "jose": "6.2.12",
